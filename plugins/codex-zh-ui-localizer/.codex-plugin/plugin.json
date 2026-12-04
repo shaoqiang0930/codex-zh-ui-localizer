@@ -1,7 +1,7 @@
 {
   "name": "codex-zh-ui-localizer",
-  "version": "1.0.0",
-  "description": "一键把已安装的 Codex 技能与插件界面名称和介绍翻译为中文，并配置未来的自动中文维护。",
+  "version": "1.1.0",
+  "description": "一键把已安装的 Codex 技能与插件界面名称和介绍翻译成中文。",
   "author": {
     "name": "SQQ",
     "url": "https://github.com/shaoqiang0930"
@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "中文界面维护 codex-zh-ui-localizer",
     "shortDescription": "技能与插件界面一键中文化",
-    "longDescription": "把本机已安装的 Codex 技能和插件 UI 元数据翻译为中文，保留内部英文标识符，并写入全局规则与每周自动维护任务。安装后执行 setup-zh-ui 即可完成配置。",
+    "longDescription": "把本机已安装的 Codex 技能和插件 UI 元数据翻译为中文，保留内部英文标识符，并写入全局规则。安装后执行 setup-zh-ui 即可完成配置；不创建后台定时任务。",
     "developerName": "SQQ",
     "category": "Productivity",
     "capabilities": [
